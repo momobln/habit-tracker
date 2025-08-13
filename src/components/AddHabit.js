@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 
-function AddHabit({ onAddHabit }) {
-  const [habitName, setHabitName] = useState('');
+function AddHabit({ onAddHabit }) {                 //function from app.js
+  const [habitName, setHabitName] = useState('');   //track typs user
 
-  const handleSubmit = (e) => {
+  const handleSubmit = (e) => {               
     e.preventDefault();
     if (habitName.trim()) {
       onAddHabit(habitName.trim());
@@ -26,5 +26,5 @@ function AddHabit({ onAddHabit }) {
     </form>
   );
 }
-
+ 
 export default AddHabit;
